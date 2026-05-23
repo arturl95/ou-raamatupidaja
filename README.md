@@ -30,7 +30,7 @@ instruction-following LLM) into an end-to-end virtual accountant for an
 ## Quick start
 
 ```bash
-git clone https://github.com/<you>/ou-raamatupidaja.git
+git clone https://github.com/arturl95/ou-raamatupidaja.git
 cd ou-raamatupidaja
 sqlite3 ou.db < db/schema.sql
 sqlite3 ou.db < db/seed_chart_of_accounts.sql
@@ -86,7 +86,7 @@ kuni aastaaruande koostamiseni.
 ### Kiire alustamine
 
 ```bash
-git clone https://github.com/<you>/ou-raamatupidaja.git
+git clone https://github.com/arturl95/ou-raamatupidaja.git
 cd ou-raamatupidaja
 sqlite3 ou.db < db/schema.sql
 sqlite3 ou.db < db/seed_chart_of_accounts.sql
