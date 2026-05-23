@@ -1,0 +1,16 @@
+# SQLite database files (each OÜ's data stays local)
+*.db
+*.db-shm
+*.db-wal
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Secrets / credentials
+.env
+*.json
+!package.json
